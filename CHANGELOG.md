@@ -2,6 +2,12 @@
 
 Die Versionsnummern verlinken auf die jeweiligen GitHub-Releases mit Download und Prüfnachweis.
 
+## [0.5.2](https://github.com/MCVnet/BlueBird-Sync/releases/tag/v0.5.2)
+
+- Türkisfarbenes BlueBird-Sync-Symbol für Dock und App-Suche.
+- Passendes monochromes Symbol für die Menüleiste.
+- Universal-DMG mit Developer-ID-Signatur und Apple-Notarisierung.
+
 ## [0.5.1](https://github.com/MCVnet/BlueBird-Sync/releases/tag/v0.5.1)
 
 Mit Apple Developer ID signiert und von Apple notarisiert. BlueBird Launcher kann die App direkt aus dem GitHub-Release aktualisieren.
