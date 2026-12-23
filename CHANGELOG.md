@@ -2,6 +2,11 @@
 
 Die Versionsnummern verlinken auf die jeweiligen GitHub-Releases mit Download und Prüfnachweis.
 
+## [0.5.3](https://github.com/MCVnet/BlueBird-Sync/releases/tag/v0.5.3)
+
+- Korrigiert die 16- und 32-Pixel-Varianten des türkisfarbenen App-Icons für die macOS-App-Suche und den Finder.
+- Universal-DMG mit Developer-ID-Signatur und Apple-Notarisierung.
+
 ## [0.5.2](https://github.com/MCVnet/BlueBird-Sync/releases/tag/v0.5.2)
 
 - Türkisfarbenes BlueBird-Sync-Symbol für Dock und App-Suche.
